@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+test-results/
+playwright-report/
+report*.html
+.env
+.vscode/mcp.json
+
+# Local planning / assignment documents
+prompt.md
+*.xlsx
+*.docx
+*.pdf
