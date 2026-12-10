@@ -144,6 +144,14 @@ playwright show-trace docs/traces/BUG-A-002.zip
 - **Lượt CI xanh mới nhất trên `main`:** [Run #48632728621](https://github.com/kinprohot/toolshop-practice--NguyenHoangLuc-DangPhuocTin/actions/runs/48632728621) — cả 3 job `test (chromium)`, `test (firefox)`, `test (webkit)` đều **Success**, job `regression on BUGGY (expected to fail)` hoàn tất với `continue-on-error: true` và xuất artifact `report-buggy`.
 - **Báo cáo lỗi BUGGY:** Xem chi tiết **7 lỗi thật** (`BUG-A-001`..`005` và `BUG-B-001`..`002`) kèm ảnh chụp và file trace tại [docs/BUG_REPORT.md](docs/BUG_REPORT.md).
 
+### Kết quả CI xanh
+
+![Kết quả CI xanh 3 trình duyệt](docs/screenshots/ci-green.png)
+
+### Playwright Trace Viewer
+
+![Playwright Trace Viewer](docs/screenshots/trace-viewer.png)
+
 ---
 
 ## 7. Sử dụng AI có kiểm chứng
