@@ -81,10 +81,9 @@ def test_contact_requires_subject_and_message(page):
 def test_footer_github_link_opens_github_in_new_tab(page):
     """Goal: verify the footer GitHub link opens its real destination in a new tab.
     Precondition: home page is loaded. Expected: a popup opens on github.com."""
-    HomePage(page).open()
-    github_link = page.locator("footer a[href*='github.com']").first
+    home = HomePage(page).open()
     with page.expect_popup() as popup_info:
-        github_link.click()
+        home.footer_github.click()
     popup = popup_info.value
     expect(popup).to_have_url(re.compile(r"^https://github\.com/"))
 
