@@ -21,6 +21,7 @@ class BasePage:
         self.cart_quantity = page.get_by_test_id("cart-quantity")
         self.nav_menu = page.get_by_test_id("nav-menu")
         self.toast = page.get_by_role("alert")
+        self.footer_github = page.locator("footer a[href*='github.com']").first
 
     def open(self):
         self.page.goto(self.route_prefix + self.path)
